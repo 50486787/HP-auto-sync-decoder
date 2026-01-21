@@ -1,0 +1,1 @@
+python decoder_json.py json "H:\DaVinci Resolve Media\(同人アニメ) [131222][RJ126421][EBIMARU-DO] SCOURGE OF THE EVIL\SCOURGE OF THE EVIL\新建文件夹\新建文件夹\sotemvc04m06_000002.json"
